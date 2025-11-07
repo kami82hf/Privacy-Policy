@@ -1,0 +1,23 @@
+Privacy Policy
+1. Scope of Privacy Protection Policy
+This Privacy Policy outlines how this App handles personally identifiable information collected when you use the App's services. This Policy does not apply to external links connected to this App, nor does it apply to personnel not commissioned by or involved in the management of this App.
+2. Method of Collection, Processing, and Use of Personal Data
+This App does not require a login account. Records, text content, data, and other materials you add within the App are only processed in the following ways:
+•	Stored locally on your device.
+•	Managed, edited, and deleted solely by you.
+•	Will not be read or accessed by us or any third party.
+Consequently, this App does not collect or transmit any usage behavior data.
+3. Data Protection
+All user-input data is stored in the local database of the device and is not synchronized to any server or third-party platform. If you delete the App, all data will be removed along with the App and cannot be recovered.
+4. External Links of the App
+This App currently does not contain any external links, advertisements, or third-party data interactions.
+5. Policy on Sharing Personal Data with Third Parties
+This App does not actively collect, transmit, or share any user's personal data. All data (including record contents, dates, settings, etc.) is stored exclusively locally on the user's device and is controlled solely by the user.
+Currently, this App has no external links, advertisements, or third-party data interactions, and therefore, no data will be shared with any third party or external service provider.
+Should future feature updates (e.g., cloud synchronization, login features, or advertising) involve data upload or third-party service integration, users will be clearly notified before the version update. Corresponding amendments will be made to this Privacy Policy to ensure that data handling practices are transparent and compliant with relevant regulations.
+6. Children and Teenager Privacy Protection
+This App is not designed for children under the age of 13 and does not actively collect, process, or transmit any personal data from children or teenagers.
+If a user is under the age of 13 (or the age defined as a child by local law), it is recommended that the App be used with the consent and accompaniment of a parent or guardian. Since this App does not have login, network transmission, or data collection features, all recorded data is stored only on the user's device. The developer will not actively obtain, analyze, or share any content.
+If future feature expansion involves user data upload, cloud synchronization, or advertising services, we will provide prior clear announcement within the App and in the Policy, and will strengthen child privacy protection measures in accordance with relevant laws (including US COPPA and EU GDPR-K).
+7. Amendment to the Privacy Protection Policy
+This App's Privacy Protection Policy will be revised at any time as necessary.
